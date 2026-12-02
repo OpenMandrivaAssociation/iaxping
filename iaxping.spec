@@ -1,10 +1,10 @@
 Summary:	IAX ping tool
 Name:		iaxping
 Version:	0
-Release:	7
+Release:	8
 License:	BSD
 Group:		Monitoring
-URL:		https://www.loudhush.ro/tools/
+URL:		https://loudhush.ro/tools/
 Source0:	http://www.loudhush.ro/opencms/opencms/loudhush/tools/iaxping.c.bz2
 BuildRoot:	%{_tmppath}/%{name}-%{version}-buildroot
 
